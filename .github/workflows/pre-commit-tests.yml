@@ -235,7 +235,7 @@ jobs:
           fetch-depth: 0
 
       - name: Validate changelog
-        uses: ansible/ansible-content-actions/.github/actions/ansible_validate_changelog@cbdec1f72eeee38b7e60d0f2346c66e622eea02a # main
+        uses: ansible/ansible-content-actions/.github/actions/ansible_validate_changelog@d630cf4406b50064a9448f66a01df53620b4c6c3 # main
 
   pre-commit:
     needs: [approval-gate, manual-approval]
