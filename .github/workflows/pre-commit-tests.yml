@@ -338,7 +338,7 @@ jobs:
        (github.event_name == 'pull_request' &&
         (needs.approval-gate.outputs.approved == 'true' ||
          needs.manual-approval.result == 'success')))
-    uses: ansible/ansible-content-actions/.github/workflows/build_import.yaml@cbdec1f72eeee38b7e60d0f2346c66e622eea02a # main
+    uses: ansible/ansible-content-actions/.github/workflows/build_import.yaml@d630cf4406b50064a9448f66a01df53620b4c6c3 # main
 
   markdown-link-check:
     needs: [approval-gate, manual-approval]
