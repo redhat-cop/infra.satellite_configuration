@@ -76,7 +76,7 @@ repos:
         entry: flake8
         types: [python]
   - repo: https://github.com/pycqa/pylint
-    rev: v4.2.0
+    rev: v4.2.1
     hooks:
       - id: pylint
         name: pylint
