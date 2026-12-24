@@ -9,9 +9,9 @@
 <!-- Further CI badges go here as above -->
 
 This Ansible Collection provides **Configuration as Code** for **Red Hat Satellite** using Ansible.
-It allows to **export** an existing Satellite configuration into a file tree and, later, **import** (apply) that configuration back into Satellite in a repeatable and automated way.
+It allows **exporting** an existing Satellite configuration into a file tree and, later, **importing** (apply) that configuration back into Satellite in a repeatable and automated way.
 
-The collection is designed to work both with `ansible-playbook` and with `ansible-navigator` (Execucion Environments).
+The collection is designed to work both with `ansible-playbook` and with `ansible-navigator` (Execution Environments).
 
 ## Features
 
@@ -21,7 +21,7 @@ The collection is designed to work both with `ansible-playbook` and with `ansibl
 
 ## Requirements
 
-The only one collection required by `infra.satellite_configuration` is the `redhat.satellite`. You can copy this `requirements.yaml` file example:
+The only collection required by `infra.satellite_configuration` is `redhat.satellite`. You can copy this `requirements.yaml` file example:
 
 ```yaml
 ---
@@ -116,7 +116,7 @@ satellite_target:
 
 `filetree_create` reads from `satellite_source`; `filetree_read` and `dispatch` write to `satellite_target`. When only one endpoint is involved, keep using the legacy `satellite` dict.
 
-The import playbook `run_filetree_read.yaml` uses two plays so `satellite_target` is resolved to `satellite` before `module_defaults` references `satellite.*` (ansible-core evaluates play-level `module_defaults` at parse time).
+The import playbook `run_filetree_read.yaml` uses two plays so that `satellite_target` is resolved to `satellite` before `module_defaults` references `satellite.*` (ansible-core evaluates play-level `module_defaults` at parse time).
 
 ### Environment overrides
 
